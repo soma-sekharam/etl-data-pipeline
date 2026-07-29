@@ -1,0 +1,6 @@
+OrderID,CustomerName,Product,Category,Quantity,Price,OrderDate
+1001,Alice,Laptop,Electronics,1,75000,2026-07-01
+1002,Bob,Mouse,Electronics,2,800,2026-07-02
+1003,Charlie,Keyboard,Electronics,1,1500,2026-07-03
+1004,David,Office Chair,Furniture,1,6500,2026-07-04
+1005,Eva,Desk,Furniture,1,12000,2026-07-05
